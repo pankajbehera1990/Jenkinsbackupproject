@@ -1,0 +1,19 @@
+pipeline{
+agent {
+label 'Built-In'
+}
+stages {
+   stage('Jenkins Backup"){
+steps{
+    sh '''
+      cd/var/lib
+      zib -r jenkinsbackup.zip
+       '''
+  }
+}
+stage ('Upload into S3 Bucket'){
+steps{
+     }
+   }
+  }
+}
